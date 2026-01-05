@@ -17,7 +17,7 @@ public class TestDemo {
 	public static void main(String[] args) {
 
 		//TestDemo t=new TestDemo();
-		System.out.println(TestDemo.getInstence().hashCode());
+		System.out.println(TestDemo.getInstence().hashCode())
 
 		//TestDemo t1=new TestDemo();
 		System.out.println(TestDemo.getInstence().hashCode());
